@@ -26,7 +26,7 @@ macOS / Linux：
 ./mvnw clean package
 ```
 
-也可以通过 IDE 直接运行 `com.example.jucusecase.JucUsecaseApplication`。
+也可以通过 IDE 直接运行 `com.jackdaw.jucusecase.JucUsecaseApplication`。
 
 ## 目录结构
 
@@ -37,10 +37,10 @@ juc-usecase
 ├── .mvn/wrapper/maven-wrapper.properties
 └── src
     ├── main
-    │   ├── java/com/example/jucusecase/JucUsecaseApplication.java
+    │   ├── java/com/jackdaw/jucusecase/JucUsecaseApplication.java
     │   └── resources/application.properties
     └── test
-        └── java/com/example/jucusecase/JucUsecaseApplicationTests.java
+        └── java/com/jackdaw/jucusecase/JucUsecaseApplicationTests.java
 ```
 
 > 需要本机已安装 JDK 21（`JAVA_HOME` 指向 JDK 21）。
