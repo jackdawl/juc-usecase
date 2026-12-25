@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: juc-usecase
+
+logging:
+  file:
+    name: logs/juc-usecase.log
+  level:
+    root: info
+    com.jackdaw.jucusecase: debug
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
